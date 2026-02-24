@@ -7,4 +7,4 @@ while True:
     passcode = int(input())
     if passcode == 123:
             break
-print('Access granted!')
+print('Access granted Pal!')
